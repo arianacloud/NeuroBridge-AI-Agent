@@ -184,7 +184,7 @@ NeuroBridge_AI_Capstone.ipynb
 
 # Author
 
-**Ariana**
+**Zahra(Ariana) Moayed**
 
 Google AI Agents Intensive Capstone Project (2026)
 
